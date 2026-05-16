@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PRM392_Flight-Booking\\API\\FlightBooking\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E24FCED1-DA9D-400B-8402-772F5DC4B1E3}|Website.csproj|d:\\prm392_flight-booking\\api\\flightbooking\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E24FCED1-DA9D-400B-8402-772F5DC4B1E3}|Website.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E24FCED1-DA9D-400B-8402-772F5DC4B1E3}|Website.csproj|d:\\prm392_flight-booking\\api\\flightbooking\\services\\flightservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E24FCED1-DA9D-400B-8402-772F5DC4B1E3}|Website.csproj|solutionrelative:services\\flightservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E24FCED1-DA9D-400B-8402-772F5DC4B1E3}|Website.csproj|d:\\prm392_flight-booking\\api\\flightbooking\\services\\flightstatusupdateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E24FCED1-DA9D-400B-8402-772F5DC4B1E3}|Website.csproj|solutionrelative:services\\flightstatusupdateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E24FCED1-DA9D-400B-8402-772F5DC4B1E3}|Website.csproj|d:\\prm392_flight-booking\\api\\flightbooking\\models\\flight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E24FCED1-DA9D-400B-8402-772F5DC4B1E3}|Website.csproj|solutionrelative:models\\flight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E24FCED1-DA9D-400B-8402-772F5DC4B1E3}|Website.csproj|d:\\prm392_flight-booking\\api\\flightbooking\\models\\flightbookingcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E24FCED1-DA9D-400B-8402-772F5DC4B1E3}|Website.csproj|solutionrelative:models\\flightbookingcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E24FCED1-DA9D-400B-8402-772F5DC4B1E3}|Website.csproj|d:\\prm392_flight-booking\\api\\flightbooking\\controllers\\aircrafttypescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E24FCED1-DA9D-400B-8402-772F5DC4B1E3}|Website.csproj|solutionrelative:controllers\\aircrafttypescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E24FCED1-DA9D-400B-8402-772F5DC4B1E3}|Website.csproj|d:\\prm392_flight-booking\\api\\flightbooking\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E24FCED1-DA9D-400B-8402-772F5DC4B1E3}|Website.csproj|solutionrelative:services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AircraftTypesController.cs",
+              "DocumentMoniker": "D:\\PRM392_Flight-Booking\\API\\FlightBooking\\Controllers\\AircraftTypesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AircraftTypesController.cs",
+              "ToolTip": "D:\\PRM392_Flight-Booking\\API\\FlightBooking\\Controllers\\AircraftTypesController.cs",
+              "RelativeToolTip": "Controllers\\AircraftTypesController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAYwCUAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T04:11:21.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FlightBookingContext.cs",
+              "DocumentMoniker": "D:\\PRM392_Flight-Booking\\API\\FlightBooking\\Models\\FlightBookingContext.cs",
+              "RelativeDocumentMoniker": "Models\\FlightBookingContext.cs",
+              "ToolTip": "D:\\PRM392_Flight-Booking\\API\\FlightBooking\\Models\\FlightBookingContext.cs",
+              "RelativeToolTip": "Models\\FlightBookingContext.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAA4wCkAAAB2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T04:09:57.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Flight.cs",
+              "DocumentMoniker": "D:\\PRM392_Flight-Booking\\API\\FlightBooking\\Models\\Flight.cs",
+              "RelativeDocumentMoniker": "Models\\Flight.cs",
+              "ToolTip": "D:\\PRM392_Flight-Booking\\API\\FlightBooking\\Models\\Flight.cs",
+              "RelativeToolTip": "Models\\Flight.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T17:16:29.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "D:\\PRM392_Flight-Booking\\API\\FlightBooking\\Services\\IUserService.cs",
+              "RelativeDocumentMoniker": "Services\\IUserService.cs",
+              "ToolTip": "D:\\PRM392_Flight-Booking\\API\\FlightBooking\\Services\\IUserService.cs",
+              "RelativeToolTip": "Services\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T17:04:42.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\PRM392_Flight-Booking\\API\\FlightBooking\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\PRM392_Flight-Booking\\API\\FlightBooking\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAswCwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-16T16:27:00.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FlightStatusUpdateService.cs",
+              "DocumentMoniker": "D:\\PRM392_Flight-Booking\\API\\FlightBooking\\Services\\FlightStatusUpdateService.cs",
+              "RelativeDocumentMoniker": "Services\\FlightStatusUpdateService.cs",
+              "ToolTip": "D:\\PRM392_Flight-Booking\\API\\FlightBooking\\Services\\FlightStatusUpdateService.cs",
+              "RelativeToolTip": "Services\\FlightStatusUpdateService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T15:04:48.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FlightService.cs",
+              "DocumentMoniker": "D:\\PRM392_Flight-Booking\\API\\FlightBooking\\Services\\FlightService.cs",
+              "RelativeDocumentMoniker": "Services\\FlightService.cs",
+              "ToolTip": "D:\\PRM392_Flight-Booking\\API\\FlightBooking\\Services\\FlightService.cs",
+              "RelativeToolTip": "Services\\FlightService.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAqwJYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T06:49:55.947Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
